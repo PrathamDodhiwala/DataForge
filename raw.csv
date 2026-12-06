@@ -1,0 +1,121 @@
+id,region,amount
+0,south,-1
+1, North ,2
+2,south,4
+3, North ,6
+4,south,8
+5, North ,10
+6,south,12
+7, North ,14
+8,south,16
+9, North ,18
+10,south,20
+11, North ,22
+12,south,24
+13, North ,-1
+14,south,28
+15, North ,30
+16,south,32
+17, North ,34
+18,south,36
+19, North ,38
+20,south,40
+21, North ,42
+22,south,44
+23, North ,46
+24,south,48
+25, North ,50
+26,south,-1
+27, North ,54
+28,south,56
+29, North ,58
+30,south,60
+31, North ,62
+32,south,64
+33, North ,66
+34,south,68
+35, North ,70
+36,south,72
+37, North ,74
+38,south,76
+39, North ,-1
+40,south,80
+41, North ,82
+42,south,84
+43, North ,86
+44,south,88
+45, North ,90
+46,south,92
+47, North ,94
+48,south,96
+49, North ,98
+50,south,100
+51, North ,102
+52,south,-1
+53, North ,106
+54,south,108
+55, North ,110
+56,south,112
+57, North ,114
+58,south,116
+59, North ,118
+60,south,120
+61, North ,122
+62,south,124
+63, North ,126
+64,south,128
+65, North ,-1
+66,south,132
+67, North ,134
+68,south,136
+69, North ,138
+70,south,140
+71, North ,142
+72,south,144
+73, North ,146
+74,south,148
+75, North ,150
+76,south,152
+77, North ,154
+78,south,-1
+79, North ,158
+80,south,160
+81, North ,162
+82,south,164
+83, North ,166
+84,south,168
+85, North ,170
+86,south,172
+87, North ,174
+88,south,176
+89, North ,178
+90,south,180
+91, North ,-1
+92,south,184
+93, North ,186
+94,south,188
+95, North ,190
+96,south,192
+97, North ,194
+98,south,196
+99, North ,198
+0,south,200
+1, North ,202
+2,south,204
+3, North ,206
+4,south,-1
+5, North ,210
+6,south,212
+7, North ,214
+8,south,216
+9, North ,218
+10,south,220
+11, North ,222
+12,south,224
+13, North ,226
+14,south,228
+15, North ,230
+16,south,232
+17, North ,-1
+18,south,236
+19, North ,238
